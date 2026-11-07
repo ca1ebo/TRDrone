@@ -1,0 +1,14 @@
+name: TRDrone
+version: '${version}'
+main: kr.terre.drone.TRDrone
+api-version: '1.20'
+author: TeRRe
+depend: [HQFramework, ItemsAdder, ProtocolLib, TAB]
+softdepend: [MagicCosmetics]
+permissions:
+  trdrone.use:
+    description: 드론 변신 사용
+    default: true
+  trdrone.admin:
+    description: 드론 아이템 등록, 지급, 강제해제, 리로드
+    default: op

@@ -1,0 +1,44 @@
+config-version: 2
+enabled: true
+
+drone-item:
+  cooldown-ticks: 10 # 우클릭 간격(틱), 20틱 = 1초
+
+appearance:
+  hide-player-body: true # 몸체 숨김
+  hide-armor: true # 착용 방어구 외형 숨김
+  show-held-item: true # 바닐라 손 아이템 표시 유지
+  hide-from-owner: true # 본인 화면에서 드론 숨김(1인칭·3인칭 모두 적용)
+  y-offset: 1.0 # 발 위치 기준 모델 중심 높이
+  scale: 0.45 # 기존 크기의 45%
+  yaw-offset: 0.0 # 모델 전방 보정(도), 제공 모델은 +Z
+
+tab:
+  enabled: true
+  hide-nametag-on-transform: true
+
+# 빈 목록이면 모든 월드 허용. TRTowny와 같은 월드 이름 목록 형식입니다.
+world-setting: []
+
+messages:
+  item-applied: "&a손에 든 아이템을 드론으로 설정했습니다."
+  item-not-set: "&c등록된 드론 아이템이 없습니다."
+  hold-item: "&c손에 아이템을 들어주세요."
+  invalid-item: "&c사용할 수 없는 아이템입니다."
+  stale-item: "&c아이템 설정이 변경되었습니다. 드론 아이템을 다시 적용해 주세요."
+  transform: "&a드론으로 변신했습니다."
+  untransform: "&e드론 변신이 해제되었습니다."
+  not-transformed: "&c현재 드론으로 변신한 상태가 아닙니다."
+  no-permission: "&c권한이 없습니다."
+  not-allowed-world: "&c이 월드에서는 드론으로 변신할 수 없습니다."
+  disabled: "&c드론 기능이 비활성화되어 있습니다."
+  spectator: "&c관전자 모드에서는 드론 변신을 사용할 수 없습니다."
+  unavailable: "&c현재 드론으로 변신할 수 없습니다. 잠시 후 다시 시도해 주세요."
+  failed: "&c드론 처리 중 오류가 발생했습니다. 관리자에게 문의해 주세요."
+  save-failed: "&c아이템 저장에 실패했습니다. 기존 등록 정보는 유지됩니다."
+  reload-success: "&aconfig.yml을 리로드하였습니다."
+  reload-failed: "&c리로드에 실패했습니다. 기존 설정은 유지됩니다."
+  invalid-amount: "&c수량은 1~2304 사이로 입력해 주세요."
+  inventory-full: "&c대상 인벤토리에 공간이 부족합니다. 아이템을 지급하지 않았습니다."
+  given: "&a%player%님에게 드론 아이템 %amount%개를 지급했습니다."
+  force-untransform: "&a%player%님의 드론 변신을 해제했습니다."

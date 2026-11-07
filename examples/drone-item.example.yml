@@ -1,0 +1,7 @@
+# 구조 설명용입니다. 이 예시를 실제 drone-item.yml로 복사하지 마세요.
+# /드론 적용 명령어가 실제 아이템으로 생성합니다.
+version: 1
+namespaced-id: trdrone:drone
+# Paper ItemStack.serializeAsBytes()의 결과를 Base64로 저장합니다.
+# 이름, 로어, CustomModelData, PDC 등 ItemStack 데이터를 포함합니다.
+item-data: '<실제 등록 시 생성되는 Base64 NBT 데이터>'
